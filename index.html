@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harshini Portfolio</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f5f4ff;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:white;
+padding:15px 30px;
+box-shadow:0 2px 8px rgba(0,0,0,0.1);
+z-index:1000;
+}
+
+header h2{
+color:#5a4cff;
+margin:0;
+}
+
+nav a{
+margin:0 10px;
+text-decoration:none;
+color:#555;
+font-weight:bold;
+cursor:pointer;
+}
+
+nav a:hover{
+color:#5a4cff;
+}
+
+/* SLIDER */
+
+.container{
+display:flex;
+width:700vw;
+height:100vh;
+transition:transform 0.7s ease;
+}
+
+.page{
+width:100vw;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:100px 20px;
+box-sizing:border-box;
+text-align:center;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+max-width:800px;
+width:90%;
+}
+
+/* PROFILE */
+
+.profile{
+width:140px;
+border-radius:50%;
+margin-bottom:20px;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.skill{
+background:#eae7ff;
+padding:10px 20px;
+margin:6px;
+border-radius:10px;
+font-weight:bold;
+color:#4c3fa3;
+}
+
+/* PROJECTS */
+
+.projects{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.project{
+background:white;
+padding:20px;
+width:260px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.project img{
+width:100%;
+border-radius:8px;
+}
+
+/* EDUCATION */
+
+.edu{
+background:white;
+padding:20px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:500px;
+}
+
+/* ACHIEVEMENTS */
+
+.achieve{
+background:white;
+padding:20px;
+margin:10px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:600px;
+}
+
+/* CONTACT */
+
+.contact{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+max-width:500px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+}
+
+.container{
+flex-direction:column;
+width:100%;
+}
+
+.page{
+width:100%;
+height:auto;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Harshini Portfolio</h2>
+
+<nav>
+<a onclick="goSlide(0)">Home</a>
+<a onclick="goSlide(1)">About</a>
+<a onclick="goSlide(2)">Education</a>
+<a onclick="goSlide(3)">Skills</a>
+<a onclick="goSlide(4)">Projects</a>
+<a onclick="goSlide(5)">Achievements</a>
+<a onclick="goSlide(6)">Contact</a>
+</nav>
+
+</header>
+
+<div class="container" id="slider">
+
+<!-- HOME -->
+
+<div class="page">
+
+<div class="card">
+
+<img src="portfolio.jpg" class="profile">
+
+<h1>Hello I'm Harshini</h1>
+
+<p>
+Welcome to my portfolio website. This portfolio showcases
+my projects, skills, education and achievements.
+</p>
+
+<p>
+I am passionate about learning web development and building
+responsive websites using modern technologies.
+</p>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<div class="page">
+
+<div class="card">
+
+<h1>About Me</h1>
+
+<p>
+I am interested in web development and programming.
+I enjoy creating creative websites and learning
+new technologies that improve my development skills.
+</p>
+
+</div>
+
+</div>
+
+<!-- EDUCATION -->
+
+<div class="page">
+
+<h1>Education</h1>
+
+<div class="edu">
+
+<h3>Bachelor Degree</h3>
+
+<p>
+Currently pursuing undergraduate studies
+in computer science related field.
+</p>
+
+</div>
+
+<div class="edu">
+
+<h3>School Education</h3>
+
+<p>
+Completed school education with strong
+interest in mathematics and science.
+</p>
+
+</div>
+
+</div>
+
+<!-- SKILLS -->
+
+<div class="page">
+
+<div class="card">
+
+<h1>Skills</h1>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Web Design</div>
+<div class="skill">GitHub</div>
+<div class="skill">UI Design</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PROJECTS -->
+
+<div class="page">
+
+<h1>Projects</h1>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="calculator.png">
+
+<h3>Scientific Calculator</h3>
+
+<p>
+A calculator created using HTML, CSS and JavaScript
+that performs mathematical operations.
+</p>
+
+</div>
+
+<div class="project">
+
+<img src="website.png">
+
+<h3>Portfolio Website</h3>
+
+<p>
+A responsive portfolio website developed
+to showcase projects and skills.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ACHIEVEMENTS -->
+
+<div class="page">
+
+<h1>Achievements</h1>
+
+<div class="achieve">
+Developed web projects including a calculator
+and personal portfolio website.
+</div>
+
+<div class="achieve">
+Continuously improving programming skills
+through learning and practice.
+</div>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="page">
+
+<div class="contact">
+
+<h1>Contact Me</h1>
+
+<p>Email: harshini@email.com</p>
+
+<p>
+Thank you for visiting my portfolio website.
+Feel free to contact me for collaboration.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function goSlide(index){
+document.getElementById("slider").style.transform =
+"translateX(-"+(index*100)+"vw)";
+}
+
+</script>
+
+</body>
+</html>
